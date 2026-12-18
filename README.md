@@ -115,6 +115,7 @@ python3 -m unittest discover -s tests -v
 
 - **Free web viewer** — drop a PNG in the browser, see the prompt: https://chatgpt-png-viewer.my99lover.workers.dev
 - **Library Exporter for ChatGPT** (Chrome extension) — bulk export your entire ChatGPT image library to one ZIP with prompts embedded in every PNG; free for 20 images, Pro $9 one-time: https://chromewebstore.google.com/detail/ioejedilpcakaaccoeljnofackhembap
+- **2026 AI Basic Act self-check** (free Korean-language web tool for Korean businesses): https://ai-basic-act-check.my99lover.workers.dev
 
 ## License
 
