@@ -1,7 +1,7 @@
 # chatgpt-png-prompt-reader
 
-> ⏳ **EDGE30 · D-1 — 30% off ends Dec 22, 2026 15:45 KST.** Library Exporter for ChatGPT Pro: $9 → **$6.30** with code `EDGE30` (auto-applied at checkout) · 30-day money-back guarantee.
-> **→ Direct checkout ($6.30): https://lovelife465.gumroad.com/l/chatgpt-library-exporter?wanted=true**
+**Library Exporter for ChatGPT Pro — $9 one-time · 30-day money-back guarantee.**
+> **→ Direct checkout: https://lovelife465.gumroad.com/l/chatgpt-library-exporter?wanted=true**
 
 **Read the prompt hidden inside ChatGPT PNG files — from your terminal. Zero dependencies, 100% local.**
 
@@ -11,7 +11,7 @@
 > **Need your *whole* ChatGPT image library exported at once?**
 > **Library Exporter for ChatGPT** is a Chrome extension that downloads your entire ChatGPT image library as one ZIP with the original prompt embedded in every PNG (+ `manifest.csv` / `manifest.json`). **Free for your 20 most recent images, Pro is a one-time $9.**
 > → Chrome Web Store: https://chromewebstore.google.com/detail/ioejedilpcakaaccoeljnofackhembap
-> → Gumroad (Pro $9 → **$6.30** with EDGE30): https://lovelife465.gumroad.com/l/chatgpt-library-exporter?wanted=true
+> → Gumroad (Pro $9 one-time): https://lovelife465.gumroad.com/l/chatgpt-library-exporter?wanted=true
 
 ---
 
